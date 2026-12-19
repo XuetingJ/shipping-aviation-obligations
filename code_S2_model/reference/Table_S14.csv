@@ -1,0 +1,7 @@
+﻿Quantity,Coefficient,Direction
+Jet,0.1989,Product output
+Diesel,0.0303,Product output
+Naphtha,0.0725,Coproduct output
+Net electricity,0.0073,Export
+Auxiliary fossil diesel,0.0010,Input
+Acetic acid,0.4928,Coproduct output

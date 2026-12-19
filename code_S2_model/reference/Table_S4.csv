@@ -1,0 +1,14 @@
+﻿Symbol,Meaning and basis,Display value
+j,FT jet per EJ adopted FT feed,0.1824
+d,FT diesel per EJ adopted FT feed,0.1235
+uF,FT auxiliary fossil diesel per EJ feed,8.6309×10^-4
+eF,FT net electricity per EJ feed,0.0140
+m,New methanol per EJ adopted feed,0.5758
+eM,New methanol net electricity per EJ feed,0.0181
+ℓ,Legacy methanol per EJ withdrawn feed,0.6000
+η,EJ electricity per EJ delivered ammonia,1.6976
+γ,"Petroleum proxy conversion, Mt proxy/EJ",80/0.9
+hN,"Ammonia debit, Mt proxy/EJ",4.0230
+cN,"Net ammonia shipping credit, Mt proxy/EJ",75.9770
+nF,Uncredited FT naphtha per EJ feed,0.1702
+hM,Uncredited new-methanol heat per EJ feed,0.2196

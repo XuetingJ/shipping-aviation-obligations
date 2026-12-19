@@ -1,0 +1,8 @@
+series,value,source
+spill all,0.022479,S5
+use all,0,S5
+ammonia spill,0,S5
+ammonia use,0.013241,S5
+net lower,43.553641665,S5
+net upper,44.559656886,S5
+net target,36.589123885,S5

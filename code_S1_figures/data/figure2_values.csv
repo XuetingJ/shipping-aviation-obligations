@@ -1,0 +1,11 @@
+series,value,source
+FT jet-share ceiling,0.59622836,"Supplementary Section S3, equation S16; Table S4"
+prescribed aviation share,0.71172502,"Table S3; main text, definition of w"
+C2 shipping,36.589123885,S5-S6 and Section S5
+C2 aviation,0,S5-S6 and Section S5
+F2 lower shipping,17.635485331,S5-S6 and Section S5
+F2 lower aviation,26.041394928834105,S5-S6 and Section S5
+F2 upper shipping,18.641501,S5-S6 and Section S5
+F2 upper aviation,26.041394928834105,S5-S6 and Section S5
+shipping floor,10.547728956165896,"S1, S5"
+aviation floor,26.041394928834105,"S1, S5"

@@ -1,0 +1,26 @@
+{
+  "FT": {
+    "jet": 0.182379579426161,
+    "diesel": 0.1235092212491723,
+    "naphtha": 0.1702104047157499,
+    "net_E": 0.013993607719993506,
+    "aux_fossil_diesel": 0.000863094627263155
+  },
+  "Green": {
+    "methanol": 0.5758332631578947,
+    "net_electricity_export": 0.018144,
+    "district_heat_export": 0.21963789473684212
+  },
+  "2B": {
+    "jet": 0.19890426259804875,
+    "diesel": 0.030345346379678475,
+    "naphtha": 0.07254434368891885,
+    "net_electricity": 0.007273720756537922,
+    "aux_diesel_kg_GJ": 0.02242237767089942,
+    "aux_diesel_EJ_EJ": 0.0009574355265474053,
+    "acetic_acid_kg_GJ": 0.4927995092505367,
+    "external_heat": null,
+    "exported_heat": null
+  },
+  "jet_floor_S7": 0.3028269608221571
+}

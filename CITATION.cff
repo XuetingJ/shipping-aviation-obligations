@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Code for: Joint fuel production constrains the compatibility of sectoral obligations"
+type: software
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/XuetingJ/shipping-aviation-obligations"
+authors:
+  - family-names: Jiang
+    given-names: Xueting
+    affiliation: "CSIRO Environment"
+  # TODO: add co-authors in manuscript order, e.g.
+  # - family-names: Surname
+  #   given-names: Given
+  #   affiliation: "CSIRO Environment"
+keywords:
+  - sustainable aviation fuel
+  - shipping decarbonization
+  - linear programming
+  - sectoral obligations
+  - Fischer-Tropsch
+  - biomass
+# After acceptance, add the article reference here:
+# preferred-citation:
+#   type: article
+#   title: "..."
+#   journal: "Cell Reports Sustainability"
+#   doi: "10.1016/..."

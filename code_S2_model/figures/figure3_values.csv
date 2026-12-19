@@ -1,0 +1,86 @@
+series,value,source
+C1 a FT feed,0.0,"S4, S6, S7"
+C1 a methanol feed,0.703675,"S4, S6, S7"
+C1 a withdrawal (subtracted),0.0,"S4, S6, S7"
+C1 b jet,0.0,"S4, S6, S7"
+C1 b diesel,0.0,"S4, S6, S7"
+C1 b methanol,0.40519928627500007,"S4, S6, S7"
+C1 b ammonia,0.007521,"S4, S6, S7"
+C1 c aviation,0.0,"S4, S6, S7"
+C1 c shipping,36.589124,"S4, S6, S7"
+C1 c auxiliary debit (subtracted),0.0,"S4, S6, S7"
+C1 increment,0.7036748029999984,"S6, S7"
+C1 net credit,36.589124,"S6, S7"
+C1 target line,36.589123885,S1
+C2 a FT feed,0.0,"S4, S6, S7"
+C2 a methanol feed,0.703675,"S4, S6, S7"
+C2 a withdrawal (subtracted),0.0,"S4, S6, S7"
+C2 b jet,0.0,"S4, S6, S7"
+C2 b diesel,0.0,"S4, S6, S7"
+C2 b methanol,0.40519928627500007,"S4, S6, S7"
+C2 b ammonia,0.007521,"S4, S6, S7"
+C2 c aviation,0.0,"S4, S6, S7"
+C2 c shipping,36.589124,"S4, S6, S7"
+C2 c auxiliary debit (subtracted),0.0,"S4, S6, S7"
+C2 increment,0.7036748029999984,"S6, S7"
+C2 net credit,36.589124,"S6, S7"
+C2 target line,36.589123885,S1
+G1 a FT feed,1.61178,"S4, S6, S7"
+G1 a methanol feed,0.0,"S4, S6, S7"
+G1 a withdrawal (subtracted),0.152271,"S4, S6, S7"
+G1 b jet,0.29395643639999997,"S4, S6, S7"
+G1 b diesel,0.19906933602,"S4, S6, S7"
+G1 b methanol,0.0,"S4, S6, S7"
+G1 b ammonia,0.013286,"S4, S6, S7"
+G1 c aviation,26.129403,"S4, S6, S7"
+G1 c shipping,10.583376,"S4, S6, S7"
+G1 c auxiliary debit (subtracted),0.123655,"S4, S6, S7"
+G1 increment,1.4595088029999985,"S6, S7"
+G1 net credit,36.589124,"S6, S7"
+G1 target line,36.589123885,S1
+F1 a FT feed,1.606351,"S4, S6, S7"
+F1 a methanol feed,0.0,"S4, S6, S7"
+F1 a withdrawal (subtracted),0.149447,"S4, S6, S7"
+F1 b jet,0.29296629538,"S4, S6, S7"
+F1 b diesel,0.198398805659,"S4, S6, S7"
+F1 b methanol,0.0,"S4, S6, S7"
+F1 b ammonia,0.013241,"S4, S6, S7"
+F1 c aviation,26.041395,"S4, S6, S7"
+F1 c shipping,10.670968,"S4, S6, S7"
+F1 c auxiliary debit (subtracted),0.123239,"S4, S6, S7"
+F1 increment,1.456903803000003,"S6, S7"
+F1 net credit,36.589124,"S6, S7"
+F1 target line,36.589123885,S1
+F2 a FT feed,1.606351,"S4, S6, S7"
+F2 a methanol feed,0.0,"S4, S6, S7"
+F2 a withdrawal (subtracted),0.0,"S4, S6, S7"
+F2 b jet,0.29296629538,"S4, S6, S7"
+F2 b diesel,0.198398805659,"S4, S6, S7"
+F2 b methanol,0.0,"S4, S6, S7"
+F2 b ammonia,0.013241,"S4, S6, S7"
+F2 c aviation,26.041395,"S4, S6, S7"
+F2 c shipping,18.641501,"S4, S6, S7"
+F2 c auxiliary debit (subtracted),0.123239,"S4, S6, S7"
+F2 increment,1.6063518030000026,"S6, S7"
+F2 net credit,44.559657,"S6, S7"
+F2 target line,36.589123885,S1
+C1 d FT,0.0,S7
+C1 d methanol,0.703675,S7
+C1 d withdrawal,0.0,S7
+C1 d net increase,0.7036748029999984,S6
+C2 d FT,0.0,S7
+C2 d methanol,0.703675,S7
+C2 d withdrawal,0.0,S7
+C2 d net increase,0.7036748029999984,S6
+G1 d FT,1.61178,S7
+G1 d methanol,0.0,S7
+G1 d withdrawal,0.152271,S7
+G1 d net increase,1.4595088029999985,S6
+F1 d FT,1.606351,S7
+F1 d methanol,0.0,S7
+F1 d withdrawal,0.149447,S7
+F1 d net increase,1.456903803000003,S6
+F2 d FT,1.606351,S7
+F2 d methanol,0.0,S7
+F2 d withdrawal,0.0,S7
+F2 d net increase,1.6063518030000026,S6

@@ -1,0 +1,12 @@
+﻿Quantity,Pooling / shipping-only,Aviation-only / combined
+FT feed,0,1.6118
+New methanol feed,0.7037,0
+Legacy feed withdrawal,0,0.1523
+Jet fuel,0,0.2940
+FT marine diesel,0,0.1991
+New methanol fuel,0.4052,0
+Legacy methanol lost,0,0.0914
+Net process electricity,0.0128,0.0226
+Ammonia fuel,0.0075,0.0133
+Ammonia service equivalent,0.0068,0.0120
+Signed shipping petroleum change,-0.4120,-0.1197
