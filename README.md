@@ -2,7 +2,7 @@
 
 Repository: <https://github.com/XuetingJ/shipping-aviation-obligations>
 
-Code accompanying the article of the same title (submitted to *Cell Reports Sustainability*).
+Code accompanying the article of the same title.
 The study uses a ten-region annual operating model at the 2050 reference state of GET-v11 to
 test whether pooled, prescribed-share and separate-floor obligations for aviation and shipping
 remain compatible when both sectors draw on joint Fischer–Tropsch production, biomass and electricity.
